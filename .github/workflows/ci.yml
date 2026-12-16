@@ -28,11 +28,11 @@ jobs:
 
   scorecards-check:
     name: Scorecards Quality Check
-    uses: feddericovonwernich/scorecards/.github/workflows/install.yml@main
+    uses: fvw-scorecards/scorecards/.github/workflows/install.yml@main
     secrets:
       github-token: ${{ secrets.GITHUB_TOKEN }}
       scorecards-catalog-token: ${{ secrets.SCORECARDS_CATALOG_TOKEN }}
       scorecards-workflow-token: ${{ secrets.SCORECARDS_WORKFLOW_TOKEN }}
     with:
-      scorecards-repo: 'feddericovonwernich/scorecards'
+      scorecards-repo: 'fvw-scorecards/scorecards'
       scorecards-branch: 'catalog'
